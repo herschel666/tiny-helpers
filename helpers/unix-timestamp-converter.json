@@ -1,0 +1,12 @@
+{
+  "name": "Unix Timestamp Converter",
+  "desc": "Convert Unix timestamps to readable dates and back",
+  "url": "https://toolsdock.online/en/tools/unix-timestamp-converter",
+  "tags": [
+    "Data transformation"
+  ],
+  "maintainers": [
+    "tahha-automates"
+  ],
+  "addedAt": "2026-12-22"
+}
